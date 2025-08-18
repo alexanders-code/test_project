@@ -7,6 +7,7 @@ namespace test_project
         static void Main(string[] args)
         {
             Console.WriteLine("Hello World!");
+            Console.WriteLine("Test commit");
         }
     }
 }
